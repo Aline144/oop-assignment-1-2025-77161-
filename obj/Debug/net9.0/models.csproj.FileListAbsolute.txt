@@ -1,0 +1,14 @@
+/Users/aline../Desktop/programacaoc#/oop-assignment-1-2025-77161/models/bin/Debug/net9.0/models
+/Users/aline../Desktop/programacaoc#/oop-assignment-1-2025-77161/models/bin/Debug/net9.0/models.deps.json
+/Users/aline../Desktop/programacaoc#/oop-assignment-1-2025-77161/models/bin/Debug/net9.0/models.runtimeconfig.json
+/Users/aline../Desktop/programacaoc#/oop-assignment-1-2025-77161/models/bin/Debug/net9.0/models.dll
+/Users/aline../Desktop/programacaoc#/oop-assignment-1-2025-77161/models/bin/Debug/net9.0/models.pdb
+/Users/aline../Desktop/programacaoc#/oop-assignment-1-2025-77161/models/obj/Debug/net9.0/models.GeneratedMSBuildEditorConfig.editorconfig
+/Users/aline../Desktop/programacaoc#/oop-assignment-1-2025-77161/models/obj/Debug/net9.0/models.AssemblyInfoInputs.cache
+/Users/aline../Desktop/programacaoc#/oop-assignment-1-2025-77161/models/obj/Debug/net9.0/models.AssemblyInfo.cs
+/Users/aline../Desktop/programacaoc#/oop-assignment-1-2025-77161/models/obj/Debug/net9.0/models.csproj.CoreCompileInputs.cache
+/Users/aline../Desktop/programacaoc#/oop-assignment-1-2025-77161/models/obj/Debug/net9.0/models.dll
+/Users/aline../Desktop/programacaoc#/oop-assignment-1-2025-77161/models/obj/Debug/net9.0/refint/models.dll
+/Users/aline../Desktop/programacaoc#/oop-assignment-1-2025-77161/models/obj/Debug/net9.0/models.pdb
+/Users/aline../Desktop/programacaoc#/oop-assignment-1-2025-77161/models/obj/Debug/net9.0/models.genruntimeconfig.cache
+/Users/aline../Desktop/programacaoc#/oop-assignment-1-2025-77161/models/obj/Debug/net9.0/ref/models.dll
